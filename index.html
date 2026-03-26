@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>12A7 — Mãi Là Ký Ức</title>
+  <meta name="description" content="Trang web lưu giữ kỷ niệm đẹp nhất của lớp 12A7 — Nơi những khoảnh khắc sống mãi theo năm tháng." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======== NAVIGATION ======== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">12<span>A7</span></a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">Về Chúng Mình</a></li>
+        <li><a href="#memories" class="nav-link">Kỷ Niệm</a></li>
+        <li><a href="#gallery" class="nav-link">Thư Viện Ảnh</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== HERO ======== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">✦ Năm học 2023 – 2026 ✦</p>
+      <h1 class="hero-title reveal">
+        Lớp <em>12A7</em><br />Mãi Là Ký Ức
+      </h1>
+      <p class="hero-sub reveal">
+        Những khoảnh khắc vui buồn, những nụ cười rực rỡ — tất cả đều sống mãi trong tim chúng mình.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#gallery" class="btn btn-primary">Xem Ảnh Kỷ Niệm</a>
+        <a href="#about" class="btn btn-ghost">Về Chúng Mình</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Cuộn xuống</span>
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ======== ABOUT ======== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Về Chúng Mình</p>
+        <h2 class="section-title">Một Tập Thể, Một Gia Đình</h2>
+        <p class="section-desc">
+          12A7 — không chỉ là một lớp học, đó là nơi chúng mình cùng nhau lớn lên,
+          cùng vấp ngã và đứng dậy, cùng tạo nên những kỷ niệm không thể nào quên.
+        </p>
+      </div>
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <span class="stat-number">40+</span>
+          <span class="stat-label">Thành Viên</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Năm Bên Nhau</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">∞</span>
+          <span class="stat-label">Kỷ Niệm</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== MEMORIES (Featured Photos) ======== -->
+  <section class="memories" id="memories">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Những Khoảnh Khắc</p>
+        <h2 class="section-title">Giây Phút Đáng Nhớ</h2>
+      </div>
+      <div class="featured-grid">
+        <!-- Large feature card -->
+        <div class="feature-card card-large reveal" data-img="GK1.jpg">
+          <img src="GK1.jpg" alt="Kỷ niệm 12A7" loading="lazy" />
+          <div class="card-overlay">
+            <p class="card-tag">Giữa Kỳ</p>
+            <h3>Cùng Nhau Vượt Khó</h3>
+          </div>
+        </div>
+        <div class="feature-card reveal" data-img="GK2.jpg">
+          <img src="GK2.jpg" alt="Kỷ niệm 12A7" loading="lazy" />
+          <div class="card-overlay">
+            <p class="card-tag">Giữa Kỳ</p>
+            <h3>Nỗ Lực Hết Mình</h3>
+          </div>
+        </div>
+        <div class="feature-card reveal" data-img="GK3.jpg">
+          <img src="GK3.jpg" alt="Kỷ niệm 12A7" loading="lazy" />
+          <div class="card-overlay">
+            <p class="card-tag">Giữa Kỳ</p>
+            <h3>Tập Trung Và Bứt Phá</h3>
+          </div>
+        </div>
+        <div class="feature-card reveal" data-img="GK4.jpg">
+          <img src="GK4.jpg" alt="Kỷ niệm 12A7" loading="lazy" />
+          <div class="card-overlay">
+            <p class="card-tag">Khoảnh Khắc</p>
+            <h3>Những Nụ Cười Rạng Rỡ</h3>
+          </div>
+        </div>
+        <div class="feature-card reveal" data-img="GK5.jpg">
+          <img src="GK5.jpg" alt="Kỷ niệm 12A7" loading="lazy" />
+          <div class="card-overlay">
+            <p class="card-tag">Giữa Kỳ</p>
+            <h3>Tinh Thần 12A7</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== GALLERY ======== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Thư Viện Ảnh</p>
+        <h2 class="section-title">Bộ Sưu Tập Kỷ Niệm</h2>
+        <p class="section-desc">Nhấn vào ảnh để xem to hơn.</p>
+      </div>
+      <div class="gallery-masonry" id="galleryGrid">
+        <div class="gallery-item reveal" data-src="10.jpg"><img src="10.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="11.jpg"><img src="11.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="12.jpg"><img src="12.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="13.jpg"><img src="13.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="14.jpg"><img src="14.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="15.jpg"><img src="15.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="16.jpg"><img src="16.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="17.jpg"><img src="17.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="18.jpg"><img src="18.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="19.jpg"><img src="19.jpg" alt="12A7 kỷ niệm" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== QUOTE BANNER ======== -->
+  <section class="quote-banner">
+    <div class="quote-orb"></div>
+    <blockquote class="quote-text reveal">
+      "Trường học cho ta kiến thức,<br />nhưng bạn bè cho ta ký ức."
+    </blockquote>
+    <p class="quote-author reveal">— 12A7, Mãi Trong Tim ❤️</p>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <p class="footer-logo">12<span>A7</span></p>
+    <p class="footer-text">Được tạo với ♥ bởi lớp 12A7 · Năm học 2023 – 2026</p>
+    <p class="footer-copy">© 2026 12A7. Mãi là ký ức đẹp.</p>
+  </footer>
+
+  <!-- ======== LIGHTBOX ======== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose" aria-label="Đóng">✕</button>
+    <button class="lb-prev" id="lbPrev" aria-label="Ảnh trước">&#8249;</button>
+    <button class="lb-next" id="lbNext" aria-label="Ảnh tiếp">&#8250;</button>
+    <div class="lb-img-wrap">
+      <img src="" alt="Lightbox" id="lbImg" />
+    </div>
+    <div class="lb-backdrop" id="lbBackdrop"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
